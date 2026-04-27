@@ -19,7 +19,7 @@ The final score evaluates the total fraction of the AOI imaged successfully, mul
 
 ## What We Did
 
-We developed a robust `plan_imaging` function in `main.py.py` that maximizes the AOI coverage while safely adhering to all physical limits and real-world simulator tracking gaps. 
+We developed a robust `plan_imaging` function in `main.py` that maximizes the AOI coverage while safely adhering to all physical limits and real-world simulator tracking gaps. 
 
 **Our Strategy (v3): Boustrophedon Rastering + Stop-and-Stare + 4-Pass Greedy Scheduling**
 1. **Grid Generation:** We divide the AOI into a grid with 75% overlap, creating an optimized target list.
@@ -49,19 +49,19 @@ pip install -r requirements.txt
 ```
 
 ### 2. Test the Submission
-You can test our scheduling script (`main.py.py`) across all 3 test cases:
+You can test our scheduling script (`main.py`) across all 3 test cases:
 ```bash
-python test_my_submission.py main.py.py
+python test_my_submission.py main.py
 ```
 
 ### Options:
 - **Test a single case:**
   ```bash
-  python test_my_submission.py main.py.py --case case1
+  python test_my_submission.py main.py --case case1
   ```
 - **Dump the full JSON breakdown** (useful for detailed inspection of rejected frames):
   ```bash
-  python test_my_submission.py main.py.py --json out.json
+  python test_my_submission.py main.py --json out.json
   ```
 
 If the code passes locally with a score `> 0`, it is structurally valid for the organizers' real grader. Due to our conservative padding and smooth SLERP easing, the schedule is highly robust against controller lag in the final Basilisk simulation.
